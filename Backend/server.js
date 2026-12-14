@@ -14,6 +14,9 @@ dns.setServers(["1.1.1.1", "0.0.0.0"]);
 app.use(express.json());
 app.use(cors());
 
+app.get("/", (req, res) => {
+    res.send("Hello from SigmaGPT Backend!");
+});
 app.use("/api", chatRoutes);
 
 app.listen(PORT, () => {
