@@ -7,6 +7,10 @@ import chatRoutes from "./routes/chat.js";
 const app = express();
 const PORT = 8080;
 
+
+import dns from "dns";
+dns.setServers(["1.1.1.1", "0.0.0.0"]);
+
 app.use(express.json());
 app.use(cors());
 
